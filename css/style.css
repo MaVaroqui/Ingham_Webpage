@@ -1,0 +1,708 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #ffffff;
+    cursor: url('../images/Curseur.png'), default;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+html, body {
+    margin: 0;
+    min-height: 100%;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 50px;
+}
+
+header img {
+    height: 60px;
+    width: auto;
+}
+
+nav a {
+    margin-left: 25px;
+    text-align: center;
+    text-decoration: none;
+    color: #222;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: url('../images/Curseur_action.png'), pointer;
+
+}
+
+.csl-entry n{
+    font-weight: bold;
+    color:#8B0000;
+}
+
+.csl-entry b{
+    font-weight: bold;
+}
+
+.csl-entry i{
+    font-weight: italic;
+}
+
+.csl-entry a{
+    text-decoration: underline;
+    color:#8B0000;
+    cursor: url('../images/Curseur_action.png'), pointer;
+}
+
+.decorative-circle {
+    position: absolute;
+    width: 120%;
+    height: 130px;
+    border-radius: 80px;
+    background: #c58d8d;
+    margin-left: 20px;
+    top: 55%;
+    transform: translate(0%, -50%);
+    z-index: 1;
+}
+
+.logo-lab {
+    height: 100px;
+    width: auto;
+    margin-right: 100px;
+}
+
+.logo-Uni {
+    height: 60px;
+    width: auto;
+}
+
+.Project-description img{
+    display: block;
+    margin: auto;
+}
+.Project-description l{
+    color: #8B0000;
+    text-align:center;
+}
+
+.bloc-text{
+    margin: auto;
+    width: 70%;
+}
+.Bloc-legend{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.line {
+    width: 100%;
+    height: 3px;
+    background-color: #8B0000;
+}
+
+.hero {
+    padding: 120px 50px;
+    text-align: left;
+
+    background: #f2f5f3;
+}
+
+.hero h2 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 700px;
+    margin: 20px;
+}
+
+.book{
+    position: relative;
+    display: grid;
+    grid-template-columns: 12% 88%;
+    align-items: center;
+    max-width: 100%;
+    margin-right: 100px;
+    text-align: justify;
+    justify-content: space-between;
+}
+
+.book img{
+    width: 70px;
+    height: auto;
+    margin-left: 60px;
+}
+
+.button {
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    background: #8B0000;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.Presentation {
+    position: relative;
+    display: grid;
+    grid-template-columns: 60% 40%;
+    align-items: center;
+    max-width: 100%;
+    margin: 20px auto;
+}
+
+.Projects h2{
+    font-size: 22px;
+    color: #172033;
+
+    border-bottom: 3px solid #8B0000;
+
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+
+}
+
+.Project-description{
+    text-align: justify;
+}
+
+.Project-description d {
+    text-align: center;
+    font-size: 22px;
+    color:#8B0000;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.Project-description i {
+    font-weight: italic;
+}
+
+
+.Project-description dd {
+    margin-top: 20px;
+    margin-right: 100px;
+}
+
+.Publications h2{
+    font-size: 22px;
+    color: #172033;
+
+    border-bottom: 3px solid #8B0000;
+
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+
+}
+
+.note::after{
+    content: "\A\A";
+    white-space: pre;
+}
+
+
+.PublicationDate h3{
+    font-size: 22px;
+    font-family: Monospace, Courier New;
+    color: #172033;
+    padding-left: 40px;
+
+    border-bottom: 2px solid #9BA3AB;
+
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.Team-picture {
+    height: auto;
+    width: 95%;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.10);
+}
+
+.Team-picture{
+    position: relative;
+    z-index: 2;
+}
+
+.Team-picture img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+.Team-text {
+    position: relative;
+    z-index: 3;
+    margin-left: -20px;
+    text-align: justify;
+}
+
+.Team-text d {
+    color:#8B0000;
+    font-weight: bold;
+    padding: 10px;
+    font-size: 32px;
+}
+
+.Team-text dd {
+    margin: 0;
+    padding: 15px;
+    font-size: clamp(0.25rem, 3vw, 1.35rem);
+    line-height: 1.3;
+    text-align: justify;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 270px 1fr;
+}
+
+.Member-picture {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.10);
+    margin-right: 20px;
+}
+
+.Member {
+    position: sticky;
+    left: 0;
+    top: 0;
+    width: 250px;
+    height: 100vh;
+    padding: 110px 50px;
+}
+
+.Member n {
+    color:#8B0000;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.Member n::after{
+  content: "\A";
+  white-space: pre;
+}
+
+.Member nn {
+    color:#8B0000;
+    text-align: justify;
+}
+
+.Member nn::after{
+  content: "\A\A";
+  white-space: pre;
+}
+
+.Member ad {
+    text-align: justify;
+}
+
+.Member ad::after{
+  content: "\A\A";
+  white-space: pre;
+}
+
+.Member mail {
+    text-decoration: underline;
+    color:#8B0000;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links img {
+    width: 30px;
+    height: 30px;
+    padding-top: 10px;
+}
+
+.team-section {
+    margin-bottom: 10px;
+}
+
+.team-section h2 {
+    font-size: 22px;
+    color: #172033;
+
+    border-bottom: 3px solid #8B0000;
+
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.team-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.member-card {
+    width: 245px;
+
+    background: white;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.10);
+    text-decoration: none;
+    color: inherit;
+}
+
+.member-card img {
+    width: 100%;
+    height: 245px;
+    cursor: url('../images/Curseur_action.png'), pointer;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.member-info {
+    padding: 15px;
+}
+
+.member-info h3 {
+    margin: 0 0 5px 0;
+
+    font-size: 14px;
+    color: #172033;
+}
+
+.member-info p {
+    margin: 0;
+
+    font-size: 13px;
+    color: #7a8799;
+}
+
+.PI-card {
+    width: 245px;
+
+    background: white;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.10);
+    text-decoration: none;
+    color: inherit;
+}
+
+.PI-card img {
+    width: 100%;
+    height: 245px;
+    cursor: url('../images/Curseur_action.png'), pointer;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.PI-info {
+    padding: 15px;
+}
+
+.PI-info h3 {
+    margin: 0 0 5px 0;
+
+    font-size: 14px;
+    color: #172033;
+}
+
+.PI-info p {
+    margin: 0;
+
+    font-size: 13px;
+    color: #7a8799;
+}
+
+/* Carte individuelle */
+
+.Grant-card {
+    display: flex;
+    align-items: center;
+    width: 90%;
+    margin-left: 50px;
+
+    background-color: white;
+    border-left: 3px solid #8B0000;
+    border-radius: 12px;
+
+    padding: 15px;
+    margin-bottom: 10px;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+}
+
+.Grant-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.Grant-logo {
+    width: 100px;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.Grant-info h3 {
+    font-size: 14px;
+    color: #172033;
+
+    margin: 0 0 5px 0;
+}
+
+.autors {
+    font-size: 12px;
+    color: #8B0000;
+
+    margin: 0 0 10px 40px;
+}
+
+/* Abstract dropdown */
+
+.abstract-details {
+    margin: 8px 40px;
+    padding-top: 0px;
+    text-align: justify;
+}
+
+.abstract-details summary {
+    cursor: pointer;
+    font-size: 12px;
+    color: #53677f;
+    font-weight: 500;
+    list-style: none;
+}
+
+.abstract-details summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Arrow */
+.abstract-details summary::before {
+    content: "";
+    display: inline-block;
+    vertical-align: middle;
+
+    width: 7px;
+    height: 7px;
+
+    border-right: 1.8px solid #a00000;
+    border-bottom: 1.8px solid #a00000;
+
+    transform: rotate(-45deg);
+    transition: transform 0.25s ease;
+
+    margin-right: 8px;
+    margin-left: 2px;
+}
+
+/* Open */
+.abstract-details[open] summary::before {
+    transform: rotate(45deg);
+}
+
+/* Abstract text */
+
+.abstract {
+    line-height: 1.5;
+    color: #17243a;
+    animation: fadeIn 0.3s ease;
+    text-align: justify;
+}
+
+.abstract p {
+    margin: 0 0 15px 0;
+}
+
+.abstract p:last-child {
+    margin-bottom: 0;
+}
+
+.journal {
+    font-size: 11px;
+    font-style: italic;
+    color: #718096;
+
+    margin: 0 0 10px 40px;
+}
+
+.journal a{
+    color: #8B0000;
+}
+
+.dates {
+    font-size: 12px;
+    color: #8B0000;
+
+    margin: 0 0 10px 0;
+}
+
+.Grant-project {
+    font-size: 11px;
+    font-style: italic;
+    color: #718096;
+
+    margin: 0;
+}
+
+.Grant-logo img {
+    max-width: 100%;
+    max-height: 60px;
+    object-fit: contain;
+}
+
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+
+    background-color: #ffffff;
+    padding: 40px 70px;
+
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+
+    transition: box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Profile picture */
+
+.profile-image {
+    flex-shrink: 0;
+    width: 250px;
+    height: auto
+    border-radius: 10%;
+    overflow: hidden;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Profile information */
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-info h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #17243a;
+    margin-bottom: 0px;
+}
+
+.profile-info h2 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #8B0000;
+    margin-bottom: 10px;
+}
+
+/* Education */
+
+.education {
+    font-family: monospace;
+    font-size: 15px;
+    color: #63748b;
+    margin-bottom: 15px;
+}
+
+/* Description */
+
+.description {
+    font-size: 18px;
+    font-weight: 300;
+    color: #586b82;
+    margin-bottom: 15px;
+}
+
+.description a{
+    font-size: 15px;
+    font-weight: 300;
+    color: #8B0000;
+}
+
+/* Email */
+
+.email {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #8B0000;
+    font-size: 18px;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.email:hover {
+    color: #006d6a;
+    text-decoration: underline;
+}
+
+.email-icon {
+    font-size: 40px;
+}
+
+
+li {
+  list-style-type: "🦟​ ";
+  padding-inline-start: 5ch;
+  margin-right: 100px;
+  text-align: justify;
+
+}
+
+section {
+    padding: 20px 50px;
+    max-width: 2000px;
+    margin: auto;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #222;
+    color: white;
+    margin-top: auto;
+}

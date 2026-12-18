@@ -380,6 +380,12 @@ nav a {
     display: block;
 }
 
+.member-card:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
 .member-info {
     padding: 15px;
 }
@@ -684,6 +690,69 @@ nav a {
     font-size: 40px;
 }
 
+/* Grid */
+
+.alumni-grid {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 12px;
+}
+
+
+/* Individual cards */
+
+.alumni-card {
+    display: block;
+
+    text-decoration: none;
+    color: inherit;
+
+    background-color: white;
+    border-radius: 8px;
+    padding: 15px;
+
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    border: 1px solid #edf0f2;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+/* Name */
+
+.alumni-card h3 {
+    font-size: 13px;
+    color: #172033;
+    margin: 0 0 5px 0;
+}
+
+
+/* Position */
+
+.alumni-position {
+    font-size: 12px;
+    color: #718096;
+    margin: 0 0 8px 0;
+}
+
+
+/* Departure date */
+
+.alumni-date {
+    font-size: 10px;
+    color: #8995a5;
+    margin: 0;
+}
+
+
+/* Hover effect */
+
+.alumni-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
 
 li {
   list-style-type: "🦟​ ";
